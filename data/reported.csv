@@ -1,0 +1,4 @@
+outcome,base_mean,early_mean,late_mean,early_p,late_p,shift_p,friedman_p,fig
+CNC,39.38,47.67,50.31,0.023,0.004,0.239,0.006,3
+Quiet,62.93,64.72,66.90,0.929,0.110,0.110,>0.05,4
+Noise,46.29,52.62,58.74,0.110,0.003,0.010,0.020,5

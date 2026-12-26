@@ -1,0 +1,24 @@
+import Audit
+#print axioms Audit.ratioNoise
+#print axioms Audit.ratioQuiet
+#print axioms Audit.bonferroni
+#print axioms Audit.bars
+#print axioms Audit.pairedIdentity
+#print axioms Audit.expansion
+#print axioms Audit.necessary
+#print axioms Audit.increasing
+#print axioms Audit.exclude
+#print axioms Audit.noSampleNoise
+#print axioms Audit.noSampleQuiet
+#print axioms Audit.witnessNoise
+#print axioms Audit.witnessQuiet
+#print axioms Audit.witnessIntervalsNoise
+#print axioms Audit.witnessIntervalsQuiet
+#print axioms Audit.cap
+#print axioms Audit.noiseLower
+#print axioms Audit.quietLower
+#print axioms Audit.uniqueTotal
+#print axioms Audit.noiseMinRadius
+#print axioms Audit.quietMinRadius
+#print axioms Audit.noiseSampleImpossible
+#print axioms Audit.quietSampleImpossible

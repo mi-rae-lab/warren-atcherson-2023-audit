@@ -1,0 +1,11 @@
+visit,rating,count
+early,--,1
+early,-,0
+early,o,2
+early,+,6
+early,++,4
+late,--,1
+late,-,1
+late,o,0
+late,+,1
+late,++,10

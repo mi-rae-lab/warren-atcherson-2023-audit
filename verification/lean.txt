@@ -1,0 +1,28 @@
+Formal input check passed for 10 scalar fields and 4 vectors (50 integers). Detected 14 altered inputs.
+Original Lien spreadsheet digest, two formulas and eight stored values matched.
+Lean 4.36.0 and pinned dependency revisions confirmed.
+Lake build passed.
+'Audit.ratioNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.ratioQuiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.bonferroni' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.bars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.pairedIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.noSampleNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.noSampleQuiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.witnessNoise' depends on axioms: [propext]
+'Audit.witnessQuiet' depends on axioms: [propext]
+'Audit.witnessIntervalsNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.witnessIntervalsQuiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.noiseLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.quietLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.uniqueTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.noiseMinRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.quietMinRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.noiseSampleImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.quietSampleImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 23 theorem dependencies checked. Radius 17 accepted and false radius 16 rejected.

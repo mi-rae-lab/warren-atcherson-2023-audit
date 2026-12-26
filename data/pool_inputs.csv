@@ -1,0 +1,23 @@
+row,Intervention_Group,ENI_Measure,Noise_ES,Noise_N,Quiet_ES,Quiet_N
+2,Site Selection,Polarity_Effect,-0.41581553984693287,8,-0.68891431905108269,8
+3,Frequency Allocation,CT_Image,0.26235741444866917,16,0.22222222222222224,16
+5,Site Selection,CT_Image,0.016145057128663688,72,0.076129032258064513,72
+6,Site Selection,Electrode_Discrimination,0.63400000000000001,25,0.50535136291495242,20
+7,Site Selection,CT_Image,0.45025338818206218,9,0.29129797073456265,4
+10,Site Selection,Low-Rate Threshold,1.8331518979937398,8,,
+11,Site Selection,Modulation Detection Threshold,1.3396505276338961,9,,
+12,Site Selection,CT_Image,0.8268699295269798,10,0.69287169473340771,11
+14,Site Selection,Low-Rate Threshold,1.5187601957585646,9,1.0389363722697056,9
+15,Frequency Allocation,X_ray_SG,-0.97630609812201508,10,,
+17,Site Selection,Modulation Detection Threshold,1.4104265049696254,8,,
+18,Site Selection,Partial Tripolar Threshold,0.32998442364543179,9,-0.05194035006784934,9
+21,Site Selection,ECAP IPG Effect,0.066438706008415838,18,,
+22,Site Selection,Multidimensional Pitch Scaling,-2.0294957183634637,3,1.2872340425531916,2
+23,,ECAP Refractory Period,-1.0704570071504329,11,,
+26,Frequency Allocation,CT_Image,,,0.18248570985555909,9
+27,Frequency Allocation,CT_Image,0.94277364004902431,10,,
+28,Frequency Allocation,CT_Image,2.1006944444444446,24,1.5107296137339055,24
+30,Frequency Allocation,Binaural Temporal Envelope Sensitivity with SSD CI users,-0.60349677869206242,7,,
+31,Site Selection,Electrode_Discrimination,1.949150624365773,12,0.67301910653073194,13
+33,Frequency Allocation,CT_Image,0.95211847843318009,10,0.54520189432575761,13
+34,Site Selection,CT_Image,-0.18955294575260026,17,0.1718625260120783,17

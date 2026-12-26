@@ -1,0 +1,10 @@
+Linux x86_64
+Python 3.14.4
+R version 4.5.2 (2025-10-31) -- "[Not] Part in a Rumble"
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5
+git version 2.53.0
+pdfimages version 26.01.0
+Matplotlib DejaVu Sans / SOURCE_DATE_EPOCH=1704067200
+UTC / OMP and OpenBLAS use one thread during release verification.
+Workbook authoring only uses Node and the bundled artifact runtime, see workbook/WORKBOOK.md.

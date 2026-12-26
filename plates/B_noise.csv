@@ -1,0 +1,13 @@
+outcome,id,visit,x,y,baseline,score,unit,change,pair
+Noise,S12,late,2133,4131,18.95,31.41,pct,12.46,single
+Noise,S15,late,2252,4175,28.84,27.45,pct,-1.39,B
+Noise,S3,late,2299,3888,32.75,53.29,pct,20.54,A
+Noise,S17,late,2383,3861,39.73,55.72,pct,15.99,single
+Noise,S11,late,2384,3977,39.82,45.27,pct,5.45,B
+Noise,S21,late,2516,3708,50.79,69.49,pct,18.7,single
+Noise,S13,late,2516,3833,50.79,58.24,pct,7.45,single
+Noise,S1,late,2540,3732,52.78,67.33,pct,14.55,single
+Noise,S9,late,2553,3619,53.87,77.5,pct,23.63,single
+Noise,S18,late,2564,3657,54.78,74.08,pct,19.3,single
+Noise,S8,late,2624,3710,59.77,69.31,pct,9.54,single
+Noise,S10,late,2733,3576,68.83,81.37,pct,12.54,A

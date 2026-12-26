@@ -1,0 +1,14 @@
+id,cnc1,cnc2,quiet1,quiet2,noise1,noise2,pref1,pref2
+S1,o,o,-,-,+,+,+,-
+S3,o,o,o,o,x,+,--,++
+S8,o,+,o,o,o,o,+,++
+S10,o,o,o,o,o,+,+,--
+S17,o,+,o,o,o,+,+,++
+S18,o,o,o,o,+,+,+,++
+S21,o,o,+,o,o,+,o,++
+S9,+,+,+,+,+,+,o,++
+S11,o,o,o,o,o,o,++,++
+S12,o,o,o,o,o,+,++,++
+S13,o,o,o,o,o,o,+,+
+S15,o,o,o,o,o,o,++,++
+S24,o,+,o,o,x,x,++,++

@@ -1,0 +1,10 @@
+outcome,condition,image,x,top,bottom,span
+CNC,base,8,417,475,523,705
+CNC,early,8,997,417,464,705
+CNC,late,8,1578,399,445,705
+Quiet,base,9,415,322,338,701
+Quiet,early,9,993,310,326,701
+Quiet,late,9,1572,295,309,701
+Noise,base,10,417,425,475,705
+Noise,early,10,997,380,430,705
+Noise,late,10,1578,336,388,705

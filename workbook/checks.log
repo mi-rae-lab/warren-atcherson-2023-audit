@@ -1,0 +1,20 @@
+4 sheets, 200 formulas including 5 citation links, 496 input and result checks passed.
+Lien input hash, headers, N31:U31 and both source formulas passed.
+Article input hash and 104 Table 2 codes passed.
+LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5
+original (Summary E8, F15, F27) 1.94915062436577 1.85407789136263 8.0
+pair_change (Summary E8, F15, F27) 1.94915062436577 1.85363904059774 8.0
+pair_zero (Summary E8, F15, F27) 1.94915062436577 1.02509656785155 8.0
+pair_invalid (Summary E8, F15, F27) 1.94915062436577 n.a. 8.0
+lien_sign (Summary E8, F15, F27) -1.94915062436577 1.85407789136263 8.0
+lien_zero (Summary E8, F15, F27) 0.0 1.85407789136263 8.0
+lien_sd (Summary E8, F15, F27) n.a. 1.85407789136263 8.0
+pair_blank (Summary E8, F15, F27) 1.94915062436577 n.a. 8.0
+lien_blank (Summary E8, F15, F27) n.a. 1.85407789136263 8.0
+lien_size (Summary E8, F15, F27) n.a. 1.85407789136263 8.0
+label_blank (Summary E8, F15, F27) 1.94915062436577 n.a. 8.0
+code (Summary E8, F15, F27) 1.94915062436577 1.85407789136263 7.0
+blank (Summary E8, F15, F27) n.a. n.a. n.a.
+restore (Summary E8, F15, F27) 1.94915062436577 1.85407789136263 8.0
+All cache-free cases passed, including restoration on the blank-input copy.
+Published workbook unchanged.

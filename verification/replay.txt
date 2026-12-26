@@ -1,0 +1,82 @@
+Pre-release checkout afac4893186960c3074f8e8ad144cd510a527189
+Command: python -B verify.py --source SOURCE_FOLDER --archive --engines
+Inventory, internal document links, 25 claim records and 12 precedents verified.
+publisher.pdf 11 matched fields
+publisher.html 11 matched fields
+pmc.html 11 matched fields
+remote-PMC10101326.1.pdf 11 matched fields
+PMC10101326.1.xml 11 matched fields
+registry/pubmed.xml 3 matched fields
+10 input hashes verified.
+Registry | 64 dated records, 25 distinct NCT candidates, 4 mutations rejected
+Registry | 64 external snapshots verified, selected fields and conference pages checked
+Formal input check passed for 10 scalar fields and 4 vectors (50 integers). Detected 14 altered inputs.
+Original Lien spreadsheet digest, two formulas and eight stored values matched.
+Lean 4.36.0 and pinned dependency revisions confirmed.
+Lake build passed.
+'Audit.ratioNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.ratioQuiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.bonferroni' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.bars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.pairedIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.noSampleNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.noSampleQuiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.witnessNoise' depends on axioms: [propext]
+'Audit.witnessQuiet' depends on axioms: [propext]
+'Audit.witnessIntervalsNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.witnessIntervalsQuiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.noiseLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.quietLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.uniqueTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.noiseMinRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.quietMinRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.noiseSampleImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.quietSampleImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 23 theorem dependencies checked. Radius 17 accepted and false radius 16 rejected.
+History and index checked. 4 commits, 105 distinct blobs. No flagged paths or credentials.
+4 sheets, 200 formulas including 5 citation links, 496 input and result checks passed.
+Lien input hash, headers, N31:U31 and both source formulas passed.
+Article input hash and 104 Table 2 codes passed.
+LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5
+original (Summary E8, F15, F27) 1.94915062436577 1.85407789136263 8.0
+pair_change (Summary E8, F15, F27) 1.94915062436577 1.85363904059774 8.0
+pair_zero (Summary E8, F15, F27) 1.94915062436577 1.02509656785155 8.0
+pair_invalid (Summary E8, F15, F27) 1.94915062436577 n.a. 8.0
+lien_sign (Summary E8, F15, F27) -1.94915062436577 1.85407789136263 8.0
+lien_zero (Summary E8, F15, F27) 0.0 1.85407789136263 8.0
+lien_sd (Summary E8, F15, F27) n.a. 1.85407789136263 8.0
+pair_blank (Summary E8, F15, F27) 1.94915062436577 n.a. 8.0
+lien_blank (Summary E8, F15, F27) n.a. 1.85407789136263 8.0
+lien_size (Summary E8, F15, F27) n.a. 1.85407789136263 8.0
+label_blank (Summary E8, F15, F27) 1.94915062436577 n.a. 8.0
+code (Summary E8, F15, F27) 1.94915062436577 1.85407789136263 7.0
+blank (Summary E8, F15, F27) n.a. n.a. n.a.
+restore (Summary E8, F15, F27) 1.94915062436577 1.85407789136263 8.0
+All cache-free cases passed, including restoration on the blank-input copy.
+Published workbook unchanged.
+Noise, continuous divisor 12, largest axis move 0.170000000 pp
+Noise, continuous divisor 11, largest axis move 0.352825527 pp
+Quiet, continuous divisor 13, largest axis move 0.131060276 pp
+Quiet, continuous divisor 12, largest axis move 0.396925389 pp
+Verified two synthetic minimum-radius examples per outcome
+Reordered rows accepted. Rejected 7 altered Python inputs and 5 altered R inputs.
+Synthetic CNC means and p values [39.38, 47.67, 50.31] [0.00622967, 0.0231298, 0.0037286, 0.23931654]
+Synthetic Noise means and p values [46.29, 52.62, 58.74] [0.02005873, 0.10951094, 0.00287341, 0.01636854]
+Noise joint display check passed under the tie-free raw asymptotic model.
+Listener margins for conditional sign checks passed.
+R version 4.5.2 (2025-10-31) source 88 values
+Table 1 records 13 age mean 54.46153846153846 arm counts [7, 5, 1]
+Outlines on 75 points agreed with the table at three thresholds. Verified 18 cap positions.
+Pinned XML, 13 Table 2 records, PDF, JPEG, 24 axis lines and 75 marker colors passed.
+Lien notebook 32 cells, XLSX path redirected. Four pools and WLS, 31 comparisons passed.
+Python and R agree on all 88 keys.
+Enumerated feasible Friedman states 224 and conditional reference distributions 40
+22 result tables and 21 figure files regenerated byte for byte. Altered result rejected.
+Inventory, internal document links, 25 claim records and 12 precedents verified.
+Replay passed.
+Post-run git status clean. Git fsck passed.

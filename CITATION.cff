@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Cite this audit by its repository name and exact commit. Cite both scientific articles separately."
+title: "Independent audit of Warren and Atcherson (2023) and the corresponding Lien meta-analysis estimate"
+type: software
+authors:
+  - name: "mi-rae-lab"
+repository-code: "https://github.com/mi-rae-lab/warren-atcherson-2023-audit"
+references:
+  - type: article
+    title: "Evaluation of a clinical method for selective electrode deactivation in cochlear implant programming"
+    authors:
+      - family-names: "Warren"
+        given-names: "Sarah E."
+      - family-names: "Atcherson"
+        given-names: "Samuel R."
+    journal: "Frontiers in Human Neuroscience"
+    year: 2023
+    doi: "10.3389/fnhum.2023.1157673"
+  - type: article
+    title: "Cochlear implant re-mapping informed by measures of viability of the electrode-neural interface: a systematic review with meta-analysis"
+    authors:
+      - family-names: "Lien"
+        given-names: "Jason Tzu-Hsien"
+      - family-names: "Williges"
+        given-names: "Ben"
+      - family-names: "Vickers"
+        given-names: "Deborah"
+    doi: "10.1038/s41598-025-09610-x"
